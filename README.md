@@ -127,3 +127,16 @@ Python 3.8 or newer. Standard library only, no packages to install.
 `openssl` and `ssh-keygen` are used when available to identify
 certificates and private keys, but the scanner works without them
 for code and config references.
+
+## Citation
+
+If you use this tool, please cite it:
+
+```bibtex
+@misc{Asghar_Jargon_PQC_Inventory_Scanner_2026,
+  author = {Asghar, Muhammad Osama},
+  title = {Jargon: PQC Inventory Scanner},
+  year = {2026},
+  url = {https://github.com/ozayyyy/Jargon}
+}
+```
