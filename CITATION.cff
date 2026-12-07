@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Jargon: PQC Inventory Scanner"
+authors:
+  - family-names: "Asghar"
+    given-names: "Muhammad Osama"
+    orcid: "https://orcid.org/0009-0004-0713-1166"
+version: 1.0.0
+date-released: 2026-12-05
+url: "https://github.com/ozayyyy/Jargon"
